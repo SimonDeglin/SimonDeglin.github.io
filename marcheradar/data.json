@@ -1,28 +1,28 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T22:42:01.062Z",
+  "generated_at": "2026-11-30T16:59:06.979Z",
   "data_origin": "ted_api",
   "collector_status": "ok",
-  "note": "TED interrogé le 2026-11-29 : 1455 avis lus, 1 procédure(s) enrichie(s) par des résultats publics. BOSA national et conseils communaux encore à raccorder.",
+  "note": "TED interrogé le 2026-11-30 : 1409 avis lus, 2 procédure(s) enrichie(s) par des résultats publics. BOSA national et conseils communaux encore à raccorder.",
   "sources": {
     "BOSA": {
       "status": "accessible",
-      "last_success": "2026-11-29T22:42:19.178Z",
+      "last_success": "2026-11-30T16:59:21.926Z",
       "scanned": 25,
       "retained": 0,
-      "period_from": "2026-11-15",
-      "period_to": "2026-11-29",
+      "period_from": "2026-11-16",
+      "period_to": "2026-11-30",
       "pages": 1,
       "complete": true,
       "raw_candidates": 25,
-      "oldest_seen": "2026-11-27",
-      "last_attempt": "2026-11-29T22:42:19.178Z",
+      "oldest_seen": "2026-11-30",
+      "last_attempt": "2026-11-30T16:59:21.926Z",
       "last_error": null,
-      "last_complete_success": "2026-11-29T22:42:19.178Z"
+      "last_complete_success": "2026-11-30T16:59:21.926Z"
     },
     "LOCALE": {
       "status": "partial",
-      "last_success": "2026-11-29T22:43:31.994Z",
+      "last_success": "2026-11-30T17:00:42.744Z",
       "sources": [
         {
           "url": "https://www.province.namur.be/conseil-provincial/projets-de-deliberations/",
@@ -104,16 +104,16 @@
   },
   "coverage": {
     "TED": "collecte automatique active",
-    "BOSA": "Collecte du Bulletin officiel active. Historique partiel : 1 page(s) parcourue(s) depuis 2026-11-15.",
+    "BOSA": "Collecte du Bulletin officiel active. Historique partiel : 1 page(s) parcourue(s) depuis 2026-11-16.",
     "communal": "Pilote de sources provinciales Liège/Namur : 4 page(s) officielle(s), 35 PDF analysé(s). Publications communales NON raccordées et couverture non exhaustive."
   },
   "metrics": {
-    "scanned": 1455,
-    "matched_current_run": 7,
-    "records": 369,
-    "review_count": 274,
-    "award_notice_count": 468,
-    "awarded_market_matches": 1,
+    "scanned": 1409,
+    "matched_current_run": 5,
+    "records": 370,
+    "review_count": 275,
+    "award_notice_count": 454,
+    "awarded_market_matches": 2,
     "award_fields_requested": false,
     "retained_as_excluded": 37,
     "excluded_reasons": {
@@ -125,31 +125,31 @@
     "queries": [
       {
         "source": "Acheteurs belges",
-        "from": "20261118",
-        "to": "20261124",
-        "found": 465,
-        "reported": 465
+        "from": "20261119",
+        "to": "20261125",
+        "found": 458,
+        "reported": 458
       },
       {
         "source": "Exécution en Belgique",
-        "from": "20261118",
-        "to": "20261124",
-        "found": 452,
-        "reported": 452
+        "from": "20261119",
+        "to": "20261125",
+        "found": 442,
+        "reported": 442
       },
       {
         "source": "Acheteurs belges",
-        "from": "20261125",
-        "to": "20261129",
-        "found": 275,
-        "reported": 275
+        "from": "20261126",
+        "to": "20261130",
+        "found": 261,
+        "reported": 261
       },
       {
         "source": "Exécution en Belgique",
-        "from": "20261125",
-        "to": "20261129",
-        "found": 263,
-        "reported": 263
+        "from": "20261126",
+        "to": "20261130",
+        "found": 248,
+        "reported": 248
       }
     ],
     "warnings": [],
@@ -171,19 +171,51 @@
       "document_historique_2024": 3
     },
     "raw_screening": {
-      "avis_attribution_analyse_separement": 468,
-      "aucun_signal_metier": 396,
-      "avis_neerlandais": 157,
-      "acheteur_flamand": 150,
-      "travaux_execution": 126,
-      "assurance_ou_nettoyage": 33,
-      "fournitures_et_location": 48,
-      "objet_hors_domaine": 49,
-      "formule_administrative_sans_signal_metier": 14,
-      "qualifie_review": 14
+      "avis_neerlandais": 156,
+      "aucun_signal_metier": 404,
+      "fournitures_et_location": 44,
+      "avis_attribution_analyse_separement": 454,
+      "acheteur_flamand": 149,
+      "assurance_ou_nettoyage": 25,
+      "travaux_execution": 113,
+      "qualifie_review": 10,
+      "objet_hors_domaine": 40,
+      "formule_administrative_sans_signal_metier": 14
     }
   },
   "items": [
+    {
+      "id": "ted:828611-2026",
+      "publicationNumber": "828611-2026",
+      "procedureIdentifier": "5a8331de-2926-4479-b91f-445308baaeee",
+      "title": "Belgique – Services offshore – Interconnexion Nautilus – Levés des fonds marins",
+      "buyer": "Elia Asset",
+      "region": "Belgique",
+      "sector": "Carto",
+      "sectors": [
+        "Carto"
+      ],
+      "score": 52,
+      "screening": "review",
+      "qualification": {
+        "version": "2026-10-29",
+        "kind": "services",
+        "route": "scope",
+        "explanation": "Indices métier à confronter aux prestations exactes du dossier.",
+        "capacityStatus": "not_assessed"
+      },
+      "matchReason": "description_ou_contexte",
+      "publication": "2026-11-30",
+      "deadline": "",
+      "cpv": [
+        "76520000"
+      ],
+      "description": "Elia Asset NV développe un nouvel interconnecteur non standard (NSI) entre la Grande-Bretagne (GB) et la Belgique, connu sous le nom de projet Nautilus Offshore Hybrid Asset (OHA). Une étude documentaire a permis d’identifier des corridors de tracé de câbles en mer du Nord. Le point d’atterrage envisagé en GB est l’île de Grain, dans le Kent, tandis que le point de raccordement en Belgique se situe sur l’île Princesse Élisabeth (PEI) – actuellement en cours de construction –, située à environ 50 km au large de Zeebruges. Depuis la PEI, le tracé rejoint ensuite la côte belge, à l’ouest du port de Zeebruges. L’Entité contractante souhaite désigner un seul entrepreneur pour réaliser une campagne d’investigation intégrée le long de ce tracé, actuellement prévue en 2027. L’Entité contractante se réserve le droit de prolonger le délai d’exécution et/ou de livraison, de sorte que tout ou partie des services puissent être exécutés ou livrés en 2028. Les services couvrent des études géophysiques terrestres et marines, des investigations géotechniques superficielles, des études environnementales et benthiques, les essais de laboratoire connexes, ainsi que la production intégrée de rapports, de cartes et de livrables SIG.",
+      "source": "TED",
+      "source_status": "api",
+      "noticeType": "cn-standard",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/828611-2026"
+    },
     {
       "id": "ted:747579-2026",
       "publicationNumber": "826802-2026",
@@ -501,7 +533,7 @@
           "versionId": "340c603a-f939-474a-a5b1-414c71f62b08",
           "documentId": "196a82a8-e244-4a19-8ddd-0cbdc7a6ba94",
           "activatedAt": "2026-11-20T08:13:46.013734",
-          "language": "NL,FR",
+          "language": "FR,NL",
           "access": "public_metadata_only",
           "downloadVerified": false,
           "sourceUrl": "https://www.publicprocurement.be/api/dos/publication-workspaces/37f86dd9-7621-41be-9adb-fe8ee5951d2f/documents?full=false&type=WORKSPACE&type=ESPD_REQUEST&type=SDI"
@@ -514,7 +546,7 @@
           "versionId": "cbc3695c-2d7f-4271-ab8c-fe65e94203da",
           "documentId": "07f02edf-59ca-4939-b32a-d406c937671f",
           "activatedAt": "2026-11-20T08:13:46.013734",
-          "language": "NL,FR",
+          "language": "FR,NL",
           "access": "public_metadata_only",
           "downloadVerified": false,
           "sourceUrl": "https://www.publicprocurement.be/api/dos/publication-workspaces/37f86dd9-7621-41be-9adb-fe8ee5951d2f/documents?full=false&type=WORKSPACE&type=ESPD_REQUEST&type=SDI"
@@ -527,7 +559,7 @@
           "versionId": "355e7a21-99cf-4ac3-8d9c-bc391c342109",
           "documentId": "1d40729f-a92d-4efc-9b68-18b193f8fa49",
           "activatedAt": "2026-11-20T08:13:46.013734",
-          "language": "NL,FR",
+          "language": "FR,NL",
           "access": "public_metadata_only",
           "downloadVerified": false,
           "sourceUrl": "https://www.publicprocurement.be/api/dos/publication-workspaces/37f86dd9-7621-41be-9adb-fe8ee5951d2f/documents?full=false&type=WORKSPACE&type=ESPD_REQUEST&type=SDI"
@@ -579,7 +611,7 @@
           "versionId": "60ffc689-4c18-4349-b97b-fdd929e97b5a",
           "documentId": "ee01fb42-78f7-433a-b2fc-e984846b83c8",
           "activatedAt": "2026-11-09T13:16:45.014614",
-          "language": "NL,FR",
+          "language": "FR,NL",
           "access": "public_metadata_only",
           "downloadVerified": false,
           "sourceUrl": "https://www.publicprocurement.be/api/dos/publication-workspaces/37f86dd9-7621-41be-9adb-fe8ee5951d2f/documents?full=false&type=WORKSPACE&type=ESPD_REQUEST&type=SDI"
@@ -618,7 +650,7 @@
           "versionId": "6b83837a-d3eb-4665-9ba4-130215fe228a",
           "documentId": "661b5f17-9360-452c-8e0c-bee16b7d54cf",
           "activatedAt": "2026-11-09T13:16:45.014614",
-          "language": "NL,FR",
+          "language": "FR,NL",
           "access": "public_metadata_only",
           "downloadVerified": false,
           "sourceUrl": "https://www.publicprocurement.be/api/dos/publication-workspaces/37f86dd9-7621-41be-9adb-fe8ee5951d2f/documents?full=false&type=WORKSPACE&type=ESPD_REQUEST&type=SDI"
@@ -631,7 +663,7 @@
           "versionId": "fd519641-59d3-4574-9fd5-2a894941a49f",
           "documentId": "58ac62d1-c7a5-4b1f-ada2-232021805e83",
           "activatedAt": "2026-11-09T13:16:45.014614",
-          "language": "NL,FR",
+          "language": "FR,NL",
           "access": "public_metadata_only",
           "downloadVerified": false,
           "sourceUrl": "https://www.publicprocurement.be/api/dos/publication-workspaces/37f86dd9-7621-41be-9adb-fe8ee5951d2f/documents?full=false&type=WORKSPACE&type=ESPD_REQUEST&type=SDI"
@@ -644,7 +676,7 @@
           "versionId": "814c6781-1ee7-47d5-8700-63724a98041e",
           "documentId": "7bdec927-9606-41d8-bba9-5ace1e4037bd",
           "activatedAt": "2026-11-20T08:13:46.013734",
-          "language": "NL,FR",
+          "language": "FR,NL",
           "access": "public_metadata_only",
           "downloadVerified": false,
           "sourceUrl": "https://www.publicprocurement.be/api/dos/publication-workspaces/37f86dd9-7621-41be-9adb-fe8ee5951d2f/documents?full=false&type=WORKSPACE&type=ESPD_REQUEST&type=SDI"
@@ -670,14 +702,14 @@
           "versionId": "cedd6315-6813-4000-ae63-4d5ffec24c2d",
           "documentId": "7740bf02-1a26-4012-be49-c9cb4807e59a",
           "activatedAt": "2026-11-20T08:13:46.013734",
-          "language": "NL,FR",
+          "language": "FR,NL",
           "access": "public_metadata_only",
           "downloadVerified": false,
           "sourceUrl": "https://www.publicprocurement.be/api/dos/publication-workspaces/37f86dd9-7621-41be-9adb-fe8ee5951d2f/documents?full=false&type=WORKSPACE&type=ESPD_REQUEST&type=SDI"
         }
       ],
       "consultationUrls": [],
-      "documentsCheckedAt": "2026-11-27T00:38:59.582Z",
+      "documentsCheckedAt": "2026-11-30T17:00:55.248Z",
       "deadlineTime": "10:00",
       "deadlineTimeZone": "Europe/Brussels",
       "deadlineSourceKind": "bosa_verified_public",
@@ -5973,7 +6005,7 @@
           "versionId": "3d46e999-b274-4751-b79c-f99dcda226c2",
           "documentId": "08e8ec6d-f48b-4d1c-96da-c1bdc6ebc276",
           "activatedAt": "2026-10-22T11:14:46.014445",
-          "language": "NL,FR",
+          "language": "FR,NL",
           "access": "public_metadata_only",
           "downloadVerified": false,
           "sourceUrl": "https://www.publicprocurement.be/api/dos/publication-workspaces/3ab3ec25-78b5-4c2f-af13-1cb572590b1c/documents?full=false&type=WORKSPACE&type=ESPD_REQUEST&type=SDI"
@@ -6032,7 +6064,7 @@
         }
       ],
       "consultationUrls": [],
-      "documentsCheckedAt": "2026-11-28T00:08:01.980Z",
+      "documentsCheckedAt": "2026-11-30T17:03:17.350Z",
       "matchReason": "description_ou_contexte",
       "screeningReason": null,
       "officialSources": [
@@ -11819,7 +11851,7 @@
           "versionId": "22cc83b1-d599-4416-96d9-c1a354861889",
           "documentId": "425d5ba1-de86-4335-b68e-3b58107c5b6d",
           "activatedAt": "2026-09-29T15:00:45.021111",
-          "language": "NL,FR",
+          "language": "FR,NL",
           "access": "public_metadata_only",
           "downloadVerified": false,
           "sourceUrl": "https://www.publicprocurement.be/api/dos/publication-workspaces/059cbd8b-a562-4cb2-9140-02728823f2a7/documents?full=false&type=WORKSPACE&type=ESPD_REQUEST&type=SDI"
@@ -11832,14 +11864,14 @@
           "versionId": "354fbb7b-5f90-4703-9d8e-dae76f7aa72f",
           "documentId": "3b9e3ed1-8163-4041-a26c-eb15668ce044",
           "activatedAt": "2026-10-05T15:31:45.185664",
-          "language": "NL,FR",
+          "language": "FR,NL",
           "access": "public_metadata_only",
           "downloadVerified": false,
           "sourceUrl": "https://www.publicprocurement.be/api/dos/publication-workspaces/059cbd8b-a562-4cb2-9140-02728823f2a7/documents?full=false&type=WORKSPACE&type=ESPD_REQUEST&type=SDI"
         }
       ],
       "consultationUrls": [],
-      "documentsCheckedAt": "2026-11-25T15:46:37.223Z",
+      "documentsCheckedAt": "2026-11-30T17:06:32.547Z",
       "matchReason": "prestation_dans_marche_de_travaux",
       "screeningReason": null,
       "officialSources": [
@@ -12333,7 +12365,35 @@
         "route": "scope",
         "explanation": "Mission globale insuffisamment décrite : aucun objet de voirie ou hydraulique identifié pour justifier un classement VRD.",
         "capacityStatus": "not_assessed"
-      }
+      },
+      "awards": [
+        {
+          "publicationNumber": "829169-2026",
+          "procedureIdentifier": "7b8d4d9f-8d45-4229-9183-daa2728bca85",
+          "publicationDate": "2026-11-30",
+          "decisionDate": "",
+          "conclusionDate": "",
+          "noticeType": "can-standard",
+          "source": "TED",
+          "sourceUrl": "https://ted.europa.eu/fr/notice/-/detail/829169-2026",
+          "selectedWinner": false,
+          "winners": [],
+          "winnerIdentifiers": [],
+          "mentionedTenderers": [],
+          "lotIdentifiers": [],
+          "offerCount": null,
+          "offerCountsByLotUnassigned": [],
+          "submissionTypes": [],
+          "winnerSelectionStatuses": [],
+          "notAwardedReasons": [],
+          "tenderValues": [],
+          "lowestTenderValues": [],
+          "highestTenderValues": [],
+          "totalAwardValues": [],
+          "caveat": "Valeurs et soumissionnaires peuvent concerner plusieurs lots. Ne pas apparier les tableaux sans preuve dans l’avis officiel."
+        }
+      ],
+      "lastPublicResultAt": "2026-11-30"
     },
     {
       "id": "ted:582711-2026",
